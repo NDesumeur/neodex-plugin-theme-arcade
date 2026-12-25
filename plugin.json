@@ -1,7 +1,7 @@
 {
   "id": "neodex.themearcade",
   "name": "Thème Borne d’arcade",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#ffd60a",
       "third": "#2f8cff",
       "lift": 1.2,
-      "about": "Une salle d’arcade : rouge, jaune et bleu francs, gros contours noirs, chiffres à points."
+      "about": "Une salle d’arcade : rouge, jaune et bleu francs, gros contours noirs, chiffres à points.",
+      "css": "arcade.css",
+      "taskbar": "arcade-barre.css"
     }
   ]
 }
